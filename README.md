@@ -1,4 +1,4 @@
-<h1 align="center">Alison Nascimento da Silva</h1>
+<h1 align="center">Alison Nascimento</h1>
 <p align="center"><b>Growth Engineer & Especialista em Implementação de IA</b><br>
 Cibersegurança & Soberania Digital <i>(em formação)</i></p>
 
