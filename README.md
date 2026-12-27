@@ -38,6 +38,7 @@ Sou um **estúdio de produto de uma pessoa só**. Pego um problema real do Brasi
 | 📦 **[AIP-CASCADE](https://github.com/alisoninprime-alt/aip-cascade)** | PWA offline-first para capturar peças e publicar anúncios no Mercado Livre via planilha. | Go · Next.js (PWA) · Google Sheets | Comércio local |
 | 💬 **[AIP-ZAZA](https://github.com/alisoninprime-alt/aip-zaza)** | App desktop para campanhas de WhatsApp (spintax, anexos, relatórios). | Go · Fyne · Evolution API · Docker | Outreach / marketing |
 | ✍️ **[AIP-Writer-Pro](https://github.com/alisoninprime-alt/aip-writer-pro)** | Agente redator de SEO: gera HTML semântico + JSON-LD + sitemap. | Go · Echo · Groq | Marketing de conteúdo |
+| 🍄 **[MicoTeca](https://github.com/alisoninprime-alt/micoteca)** | Rede social DAO para growers: identidade por carteira, conteúdo no IPFS e grants por voto da comunidade. | Go · MetaMask · IPFS/Pinata · Groq | Web3 / comunidade |
 
 Cada repositório traz um **PRD & Especificação Arquitetural** (`PRD.md`) com visão, catálogo de apps, diagramas de fluxo, UML de domínio e matriz RBAC.
 
