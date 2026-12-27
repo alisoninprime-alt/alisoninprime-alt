@@ -1,13 +1,6 @@
-<!--
-  Este é o README do seu PERFIL do GitHub.
-  Publique-o num repositório PÚBLICO com o MESMO nome do seu usuário:
-  repositório: alisoninprime-alt/alisoninprime-alt  →  arquivo README.md
-  (O GitHub mostra esse README no topo do seu perfil.)
--->
-
 <h1 align="center">Alison Nascimento</h1>
 <p align="center"><b>Arquiteto de Soberania &amp; Convergência</b></p>
-<p align="center">Antropólogo · Marqueteiro de Produto · Cibersegurança - Inteligência de Ameaças<br>
+<p align="center">Antropólogo · Marqueteiro de Produto · Cibersegurança em transição<br>
 Construo IA soberana dentro dos canais que o brasileiro já usa — WhatsApp, planilha, Telegram e vídeo.</p>
 
 <p align="center">
@@ -26,7 +19,7 @@ Construo IA soberana dentro dos canais que o brasileiro já usa — WhatsApp, pl
 
 Sou um **estúdio de produto de uma pessoa só**. Pego um problema real do Brasil — comércio local, criadores de conteúdo, varejo, transparência pública — e entrego um produto de verdade com uma linha de montagem repetível: **Go + Next.js + um LLM (Groq) + um canal popular**.
 
-- 🎓 Cursando **Cibersegurança** em UNIFECAF.
+- 🎓 Cursando **Cibersegurança** e em transição para a área.
 - 🧭 Olhar de **antropólogo** para ler a tecnologia; mão de **marqueteiro** para distribuí-la; cuidado de **engenheiro defensivo** para protegê-la.
 - 🛡️ Interesses: **APT & ciberguerra**, **IA agêntica e seus riscos**, **soberania digital**.
 - 🇧🇷 Tudo em **português**, para o Brasil real.
@@ -81,3 +74,4 @@ Problema local  →  [ Go backend ]  +  [ LLM via Groq ]  +  [ canal popular ]  
 - 🔗 LinkedIn: *(adicione aqui)*
 - ✉️ Contato: *(adicione o e-mail/forma de contato que você quiser tornar pública)*
 
+<sub>Perfil montado com apoio do Claude · a cargo de Alison Nascimento manter o conteúdo.</sub>
