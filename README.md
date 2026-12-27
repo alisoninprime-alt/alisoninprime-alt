@@ -7,7 +7,7 @@
 
 <h1 align="center">Alison Nascimento</h1>
 <p align="center"><b>Arquiteto de Soberania &amp; Convergência</b></p>
-<p align="center">Antropólogo · Marqueteiro de Produto · Cibersegurança em transição<br>
+<p align="center">Antropólogo · Marqueteiro de Produto · Cibersegurança - Inteligência de Ameaças<br>
 Construo IA soberana dentro dos canais que o brasileiro já usa — WhatsApp, planilha, Telegram e vídeo.</p>
 
 <p align="center">
