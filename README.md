@@ -1,6 +1,7 @@
 <h1 align="center">Alison Nascimento</h1>
-<p align="center"><b>Growth Engineer & Especialista em Implementação de IA</b><br>
-Cibersegurança & Soberania Digital <i>(em formação)</i></p>
+<p align="center"><b>Arquiteto de Soberania & Convergência</b></p>
+<p align="center">Antropólogo · Marqueteiro de Produto · Cibersegurança — Inteligência de Ameaças<br>
+Construo IA soberana dentro dos canais que o brasileiro já usa — WhatsApp, planilha, Telegram e vídeo.</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/alison-nascimento-430829230"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -21,7 +22,7 @@ Construí minha base em **engenharia social aplicada** e **análise de comportam
 
 Conduzo projetos autorais que unem **IA generativa**, **SEO técnico** e **infraestrutura descentralizada (Web3/IPFS)**, com foco crescente em **soberania de dados e resiliência digital** — unindo a capacidade de comunicar em escala ao compromisso de construir sistemas transparentes, auditáveis e centrados no usuário.
 
-> **Arquiteto de Soberania & Convergência** — antropólogo, marqueteiro de produto e cibersegurança em transição, construindo IA soberana para o Brasil real.
+> **Arquiteto de Soberania & Convergência** — construindo IA soberana para o Brasil real, dentro dos canais que o brasileiro já usa.
 
 ---
 
