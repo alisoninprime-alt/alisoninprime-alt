@@ -1,30 +1,40 @@
-<h1 align="center">Alison Nascimento</h1>
-<p align="center"><b>Arquiteto de Soberania &amp; Convergência</b></p>
-<p align="center">Antropólogo · Marqueteiro de Produto · Cibersegurança em transição<br>
-Construo IA soberana dentro dos canais que o brasileiro já usa — WhatsApp, planilha, Telegram e vídeo.</p>
+<h1 align="center">Alison Nascimento da Silva</h1>
+<p align="center"><b>Growth Engineer & Especialista em Implementação de IA</b><br>
+Cibersegurança & Soberania Digital <i>(em formação)</i></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Groq_LLM-F55036?style=flat&logo=groq&logoColor=white" alt="Groq">
+  <a href="https://linkedin.com/in/alison-nascimento-430829230"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:alisonppsantos13@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://atletadopropriocorre.com.br"><img src="https://img.shields.io/badge/Site-atletadopropriocorre.com.br-1a7f37?style=flat&logo=firefox&logoColor=white" alt="Site"></a>
+  <img src="https://img.shields.io/badge/Cotia%20·%20Grande%20SP-555?style=flat&logo=googlemaps&logoColor=white" alt="Localização">
 </p>
+
+<p align="center"><i>Disponível imediatamente · Home Office / Presencial (Grande SP) · Freelance / CLT / PJ</i></p>
 
 ---
 
-## 👋 Sobre mim
+## 🧭 A Convergência
 
-Sou um **estúdio de produto de uma pessoa só**. Pego um problema real do Brasil — comércio local, criadores de conteúdo, varejo, transparência pública — e entrego um produto de verdade com uma linha de montagem repetível: **Go + Next.js + um LLM (Groq) + um canal popular**.
+Profissional com mais de **6 anos** na interseção entre **marketing digital, growth e engenharia de produto**, hoje em formação em **Cibersegurança (UniFECAF)** e em desenvolvimento **full-stack** (Golang, TypeScript, SQL, Docker).
 
-- 🎓 Cursando **Cibersegurança** e em transição para a área.
-- 🧭 Olhar de **antropólogo** para ler a tecnologia; mão de **marqueteiro** para distribuí-la; cuidado de **engenheiro defensivo** para protegê-la.
-- 🛡️ Interesses: **APT & ciberguerra**, **IA agêntica e seus riscos**, **soberania digital**.
-- 🇧🇷 Tudo em **português**, para o Brasil real.
+Construí minha base em **engenharia social aplicada** e **análise de comportamento do consumidor**, liderando campanhas B2B/B2C com **+70% de engajamento orgânico** e **+20% em conversão**. Hoje direciono essa mesma capacidade analítica para **sistemas técnicos**: desenvolvi um **dashboard de BI em tempo real (Go + HTMX + SQL)** em produção 24/7 na **Decathlon**, reduzindo a análise de vendas de horas para segundos.
 
-> *"Eu transformo IA em ferramenta útil dentro dos canais que o brasileiro já usa — com olho de antropólogo, mão de marqueteiro e cuidado de quem entende de segurança."*
+Conduzo projetos autorais que unem **IA generativa**, **SEO técnico** e **infraestrutura descentralizada (Web3/IPFS)**, com foco crescente em **soberania de dados e resiliência digital** — unindo a capacidade de comunicar em escala ao compromisso de construir sistemas transparentes, auditáveis e centrados no usuário.
+
+> **Arquiteto de Soberania & Convergência** — antropólogo, marqueteiro de produto e cibersegurança em transição, construindo IA soberana para o Brasil real.
+
+---
+
+## 🛠️ Stack de Fronteira
+
+| Área | Tecnologias |
+|---|---|
+| **Dev & Dados** | Golang · TypeScript · HTMX · SQL · Docker · Git · Dashboards de BI em tempo real |
+| **IA Generativa & Automação** | Groq · geração de copy/landing pages · Python (análise de dados) |
+| **Infra Soberana & Web3** | Blockchain · IPFS · autenticação MetaMask · identidade descentralizada |
+| **Growth & Estratégia** | Marketing B2B/B2C · Growth · Copywriting · SEO · CRO · análise de comportamento |
+| **Cibersegurança** *(em formação)* | Bacharelado em Defesa Cibernética (UniFECAF) · Google Cybersecurity |
+| **Audiovisual** | Photoshop · After Effects · Canva · CapCut |
 
 ---
 
@@ -37,42 +47,33 @@ Sou um **estúdio de produto de uma pessoa só**. Pego um problema real do Brasi
 | 📊 **[VIEWBOOST](https://github.com/alisoninprime-alt/viewboost)** | Dashboard de loja em tempo real: KPIs, checklist, avisos e insights de IA. | Go · SSE · Google Sheets · Groq | Varejo (B2B) |
 | 📦 **[AIP-CASCADE](https://github.com/alisoninprime-alt/aip-cascade)** | PWA offline-first para capturar peças e publicar anúncios no Mercado Livre via planilha. | Go · Next.js (PWA) · Google Sheets | Comércio local |
 | 💬 **[AIP-ZAZA](https://github.com/alisoninprime-alt/aip-zaza)** | App desktop para campanhas de WhatsApp (spintax, anexos, relatórios). | Go · Fyne · Evolution API · Docker | Outreach / marketing |
-| ✍️ **[AIP-Writer-Pro](https://github.com/alisoninprime-alt/aip-writer-pro)** | Agente redator de SEO: gera HTML semântico + JSON-LD + sitemap. | Go · Echo · Groq | Marketing de conteúdo |
+| ✍️ **[AIP-Writer-Pro](https://github.com/alisoninprime-alt/aip-writer-pro)** | Agente redator de SEO: imagem + link de produto → página completa com copy e CTA. | Go · Echo · Groq | Marketing de conteúdo |
 | 🍄 **[MicoTeca](https://github.com/alisoninprime-alt/micoteca)** | Rede social DAO para growers: identidade por carteira, conteúdo no IPFS e grants por voto da comunidade. | Go · MetaMask · IPFS/Pinata · Groq | Web3 / comunidade |
 
-Cada repositório traz um **PRD & Especificação Arquitetural** (`PRD.md`) com visão, catálogo de apps, diagramas de fluxo, UML de domínio e matriz RBAC.
+Cada repositório traz um **PRD & Especificação Arquitetural** (`PRD.md`) com visão, catálogo de apps, diagramas de fluxo, UML de domínio, matriz RBAC, DDL, observabilidade e critérios de aceite.
 
 ---
 
-## 🧱 Como eu construo
+## 💼 Experiência (destaques)
 
-```text
-Problema local  →  [ Go backend ]  +  [ LLM via Groq ]  +  [ canal popular ]  →  Produto
-                     (API, fila,         (cérebro)          (WhatsApp, planilha,
-                      segurança)                             Telegram, vídeo)
-```
+**Decathlon Brasil** — *Aprendiz, Operações de Varejo & Ferramentas Internas* (set/2025–jul/2026)
+Dashboard interno de **BI de baixa latência (Go + HTMX + SQL)** em produção 24/7, consolidando vendas e performance em tempo real — análise de horas para segundos. Automação de KPIs com **Python**.
 
-- **Backend:** Go (Gin/Echo), fila durável (outbox + `FOR UPDATE SKIP LOCKED`), programação defensiva.
-- **Frontend:** Next.js / TypeScript, PWA, SSE em tempo real.
-- **Dados:** PostgreSQL (Neon), auditoria append-only, RBAC e, onde aplicável, RLS.
-- **IA:** Groq (Llama) com saída JSON estrita e validação de schema.
-- **Deploy:** Railway, Vercel, Docker.
+**GS Trator Peças** — *Marketing / Vendas* (2024–2025)
+Vídeos com storytelling (**+70% engajamento**); estratégias B2B/B2C; prospecção com **+20% de conversão**.
 
 ---
 
-## 📈 GitHub
+## 🎓 Formação
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alisoninprime-alt&show_icons=true&hide_border=true" alt="stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alisoninprime-alt&layout=compact&hide_border=true" alt="top langs">
-</p>
+- **Bacharelado — Defesa Cibernética / Cibersegurança**, UniFECAF *(fev/2026–ago/2028)*
+- **Google Cybersecurity — Curso Técnico**, Google *(jan/2026–jul/2026)*
 
 ---
 
 ## 📫 Contato
 
-- 💼 Portfólio: *(adicione aqui o seu link)*
-- 🔗 LinkedIn: *(adicione aqui)*
-- ✉️ Contato: *(adicione o e-mail/forma de contato que você quiser tornar pública)*
-
-<sub>Perfil montado com apoio do Claude · a cargo de Alison Nascimento manter o conteúdo.</sub>
+- **LinkedIn:** [alison-nascimento-430829230](https://linkedin.com/in/alison-nascimento-430829230)
+- **Email:** alisonppsantos13@gmail.com
+- **Site:** [atletadopropriocorre.com.br](https://atletadopropriocorre.com.br)
+- **Local:** Cotia · Grande São Paulo, Brasil
