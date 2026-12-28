@@ -22,6 +22,17 @@ Construí minha base em **engenharia social aplicada** e **análise de comportam
 
 Conduzo projetos autorais que unem **IA generativa**, **SEO técnico** e **infraestrutura descentralizada (Web3/IPFS)**, com foco crescente em **soberania de dados e resiliência digital** — unindo a capacidade de comunicar em escala ao compromisso de construir sistemas transparentes, auditáveis e centrados no usuário.
 
+7 aplicações desenvolvidas em Go,cada uma documentada com especificação de arquitetura e requisitos de segurança
+(controle de acesso, segregação de dados, trilha de auditoria e mitigação OWASP).
+Foco em segurança de aplicações (AppSec/DevSecOps) e em segurança de sistemas de
+IA e agentes autônomos — incluindo agentes auditáveis, com registro de ações,
+aprovação humana e proteção contra prompt injection e excesso de agência.
+Mentalidade de "secure by design": construir rápido com apoio de IA, mas com
+revisão de segurança e gestão de risco em cada etapa. Trago ainda uma base sólida
+de marketing orgânico e criação de conteúdo (produção e edição de vídeo, estratégia
+de audiência), útil para conscientização em segurança (security awareness),
+documentação clara e comunicação de risco para times técnicos e não técnicos.
+
 > **Arquiteto de Soberania & Convergência** — construindo IA soberana para o Brasil real, dentro dos canais que o brasileiro já usa.
 
 ---
